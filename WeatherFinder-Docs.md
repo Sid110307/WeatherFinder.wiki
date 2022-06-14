@@ -1,4 +1,4 @@
-# Welcome to the WeatherFinder wiki!
+# WeatherFinder Docs
 
 > This is a simple weather report website.
 
