@@ -4,7 +4,7 @@
 
 ## How it works
 
-### It works with a few tools in the background:
+### Tools used:
 - [React](https://reactjs.org/) - A frontend framework
 - [i18next](https://www.i18next.com/) - An internationalization library
 - [PostCSS](https://postcss.org/) - A styling transformer
