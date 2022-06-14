@@ -1,0 +1,3 @@
+Welcome to the WeatherFinder wiki!
+
+I genuinely don't think anyone is going to look at this are they...
