@@ -1,5 +1,3 @@
-# WeatherFinder Docs
-
 > This is a simple weather report website.
 
 ## How it works
