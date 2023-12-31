@@ -1,4 +1,4 @@
-Copyright (c) 2022 [Siddharth Praveen Bharadwaj](https://Sid110307.github.io/Sid110307). All rights reserved.
+Copyright (c) 2022 [Siddharth Praveen Bharadwaj](https://Sid110307.github.io/Sid110307).
 
 Tested by [Krithik Manyam](https://github.com/MAGMA10MAN).
 
